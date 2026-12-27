@@ -9,3 +9,5 @@ job_data.json
 match_result.json
 Docker/
 .dockerignore
+Auto/
+reinforce/
